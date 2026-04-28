@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    background-color: #222;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+overflow-y: hidden;}
+.card{
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(115deg, #7ed4bd, #a2b248);
+    color: #fff;
+    margin: 100px auto 0;
+    padding: 40px 35px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 13px;
+
+}
+.search{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.search input{
+    width: 80%;
+    height: 50px;
+    padding: 0 15px;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    background:#ebfffc ;
+    color: #555;
+    flex: 1;
+    margin-right: 16px;
+
+}
+.search button{
+    width: 60px;
+    height: 60px;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    background: #ebfffc;
+    cursor:pointer;
+}
+.search button img{
+    width: 25px;
+}
+.weather_icon{
+    width: 170px;
+    margin-top: 30px;
+}
+.weather h1{
+    font-size: 80px;
+    font-weight:500;
+}
+.weather h2{
+    font-size: 40px;
+    font-weight:350;
+    margin-top: -10px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+.col img{
+    width: 40px;
+    margin-right: 10px;
+}
+.Humidity, .Wind{
+    font-size: 28px;
+    margin-top:-6px;
+}
+.weather{
+    display: none;
+}
+.error{
+    text-align: left;
+    margin-left: 10px;
+    margin-top: 10px;
+    font-size: 14px;
+    display: none;
+}
